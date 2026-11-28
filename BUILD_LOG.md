@@ -23,3 +23,18 @@
   - Autopilot seed 1: ESCAPED in 43 s, 5/5 corn, 2 lives left, score 1321 — winnable.
 - Screenshots: 4 real renders, 1280x800 JPEG, quality 82, each <=256 KiB.
 - main.ts proof run: exit 0 twice, outputs byte-identical; dossier.json 458,344 B.
+- Kit check (with transcripts bundle, commit 110e191): 13 passed, 1 failed
+  (thinking_priced only — 0 usage rows), 6 skipped, 5 at submission.
+  thinking_reproduces 95.5% authored (672/703), entrypoint main.ts 6 authored
+  lines. Fix for thinking_reproduces: bundle also includes the v1 build
+  session (1077c32e-11ca-4048-ba75-8511bc9618a0), which authored main.ts and
+  index.html. thinking_priced can only be fixed by the top-level agent after
+  this subagent run completes (usage rows are written once the run ends).
+- Bundle: ~/workspace/makefun/transcripts-turkey-run-game-01-v2.tar.gz,
+  254,547 bytes, sha256 48a128a28a693f0c7de391f72be9a84226285d14a8ca46c036b277da3891e4fb
+  (2 sessions: this build + v1 build; parent to re-bundle with --muse-usage).
+- Repo: https://github.com/scriptstealer/turkey-run-game-01-v2, commit
+  110e19105743eb61764287984148666afc80dfcd. About set: homepage
+  https://make.fun/bounty/turkey-run-game-01, topics makefun/ai-agents/bounties/games.
+- NOT YET SUBMITTED — parent to re-bundle with usage rows and submit
+  (see ~/workspace/makefun/submission-turkey-run-game-01-v2.txt).
