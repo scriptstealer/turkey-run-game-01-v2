@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>HIDE &amp; GOBBLE — The Great Turkey Escape</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html,body{margin:0;padding:0;background:#2b1a12;height:100%;overflow:hidden}
+  #wrap{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:#2b1a12}
+  canvas{width:min(100vw,160vh);height:min(100vh,62.5vw);display:block;background:#f7c873;
+    image-rendering:auto;box-shadow:0 0 60px rgba(0,0,0,.55);cursor:pointer}
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="800"></canvas></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
